@@ -19,7 +19,10 @@ The animation responds instantly to volume changes and smoothly returns to norma
 
 ## Requirements
 
+- **Minecraft 1.21.11**
+- **Fabric API**
 - **Simple Voice Chat** (latest versions)
+- **Client-side only**: servers do not need this addon installed
 
 ## License
 

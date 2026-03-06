@@ -3,6 +3,7 @@ package com.meekdev.openheads.client;
 import com.meekdev.openheads.VoiceChatIntegration;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
+import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents;
 import net.minecraft.client.MinecraftClient;
 
 import java.util.HashMap;
@@ -27,6 +28,7 @@ public class OpenheadsClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
+        ClientPlayConnectionEvents.DISCONNECT.register((handler, client) -> VoiceChatIntegration.TALKING_PLAYERS.clear());
         ClientTickEvents.END_CLIENT_TICK.register(this::onClientTick);
     }
 

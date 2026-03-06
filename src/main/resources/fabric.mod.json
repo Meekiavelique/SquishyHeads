@@ -8,16 +8,13 @@
   "contact": {},
   "license": "All-Rights-Reserved",
   "icon": "assets/openheads/icon.png",
-  "environment": "*",
+  "environment": "client",
   "entrypoints": {
     "fabric-datagen": [
       "com.meekdev.openheads.client.OpenheadsDataGenerator"
     ],
     "client": [
       "com.meekdev.openheads.client.OpenheadsClient"
-    ],
-    "main": [
-      "com.meekdev.openheads.Openheads"
     ],
     "voicechat": [
       "com.meekdev.openheads.VoiceChatIntegration"
